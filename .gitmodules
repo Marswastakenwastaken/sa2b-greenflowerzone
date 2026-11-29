@@ -1,0 +1,6 @@
+[submodule "sa2-mod-loader"]
+	path = sa2-mod-loader
+	url = https://github.com/X-Hax/sa2-mod-loader
+[submodule "sa2b-render-fix"]
+	path = sa2b-render-fix
+	url = https://github.com/shaddatic/sa2b-render-fix
