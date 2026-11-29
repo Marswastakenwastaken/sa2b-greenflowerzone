@@ -1,0 +1,23 @@
+TEXTURE_START
+
+TEXTURENAME     texture_OBJTEX_GFZA1[]
+START
+        TEXN ( (void*)"fwr2b0" ),
+        TEXN ( (void*)"fwr3a0" ),
+        TEXN ( (void*)"fwr1a0" ),
+        TEXN ( (void*)"tre1a0" ),
+        TEXN ( (void*)"bus1a0" ),
+        TEXN ( (void*)"EMBMA0" ),
+        TEXN ( (void*)"EMBMB0" ),
+        TEXN ( (void*)"EMBMC0" ),
+        TEXN ( (void*)"EMBMD0" ),
+        TEXN ( (void*)"EMBME0" )
+END
+
+TEXTURELIST     texlist_OBJTEX_GFZA1[]
+START
+TextureList     texture_OBJTEX_GFZA1,
+TextureNum      10,
+END
+
+TEXTURE_END

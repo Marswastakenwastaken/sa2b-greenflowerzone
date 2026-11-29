@@ -1,0 +1,14 @@
+TEXTURE_START
+
+TEXTURENAME     texture_orange[]
+START
+        TEXN ( (void*)"fwr1a0" )
+END
+
+TEXTURELIST     texlist_orange[]
+START
+TextureList     texture_orange,
+TextureNum      1,
+END
+
+TEXTURE_END

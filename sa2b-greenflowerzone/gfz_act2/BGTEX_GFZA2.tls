@@ -1,0 +1,19 @@
+TEXTURE_START
+
+TEXTURENAME     texture_BGTEX_GFZA2[]
+START
+        TEXN ( (void*)"gfz_bg1" ),
+        TEXN ( (void*)"gfz_bg2" ),
+        TEXN ( (void*)"gfz_bg3" ),
+        TEXN ( (void*)"gfz_bg4" ),
+        TEXN ( (void*)"gfz_bg5" ),
+        TEXN ( (void*)"gfz_bg6" ),
+END
+
+TEXTURELIST     texlist_BGTEX_GFZA2[]
+START
+TextureList     texture_BGTEX_GFZA2,
+TextureNum      6,
+END
+
+TEXTURE_END

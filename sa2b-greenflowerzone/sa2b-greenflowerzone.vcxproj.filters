@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="gfz_act1">
+      <UniqueIdentifier>{13232a0f-f0e5-46a1-bba2-1f1e996bfa45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mzLib">
+      <UniqueIdentifier>{3ea1f5f9-e147-4dd2-b8ed-070530540018}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="advertise">
+      <UniqueIdentifier>{ed9e9db8-8998-4699-8035-b084c5f14fe0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="gfz_act2">
+      <UniqueIdentifier>{dfcaa18c-a84c-493b-88e8-52bcf46bcf13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object">
+      <UniqueIdentifier>{10856671-0512-4fa0-aaac-d98829daf364}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="gfz_act1\stg_act1.cpp">
+      <Filter>gfz_act1</Filter>
+    </ClCompile>
+    <ClCompile Include="mzLib\mz_chunk.cpp">
+      <Filter>mzLib</Filter>
+    </ClCompile>
+    <ClCompile Include="mzLib\mz_font.cpp">
+      <Filter>mzLib</Filter>
+    </ClCompile>
+    <ClCompile Include="mzLib\mz_lib.cpp">
+      <Filter>mzLib</Filter>
+    </ClCompile>
+    <ClCompile Include="mzLib\mz_light.cpp">
+      <Filter>mzLib</Filter>
+    </ClCompile>
+    <ClCompile Include="mzLib\mz_malloc.cpp">
+      <Filter>mzLib</Filter>
+    </ClCompile>
+    <ClCompile Include="mzLib\mz_njdraw.cpp">
+      <Filter>mzLib</Filter>
+    </ClCompile>
+    <ClCompile Include="gfz_advertise.cpp">
+      <Filter>advertise</Filter>
+    </ClCompile>
+    <ClCompile Include="object\o_bush.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="object\o_flower.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="object\o_tree.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="gfz_act2\stg_act2.cpp">
+      <Filter>gfz_act2</Filter>
+    </ClCompile>
+    <ClCompile Include="object\o_spike.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="object\o_emblem.cpp">
+      <Filter>object</Filter>
+    </ClCompile>
+    <ClCompile Include="mzLib\mz_shadow.cpp">
+      <Filter>mzLib</Filter>
+    </ClCompile>
+    <ClCompile Include="gfz_act1\o_wall.cpp">
+      <Filter>gfz_act1</Filter>
+    </ClCompile>
+    <ClCompile Include="gfz_savedata.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="modloader.h" />
+    <ClInclude Include="gfz_act1\stg_act1.h">
+      <Filter>gfz_act1</Filter>
+    </ClInclude>
+    <ClInclude Include="mzLib\mz_chunk.h">
+      <Filter>mzLib</Filter>
+    </ClInclude>
+    <ClInclude Include="mzLib\mz_font.h">
+      <Filter>mzLib</Filter>
+    </ClInclude>
+    <ClInclude Include="mzLib\mz_lib.h">
+      <Filter>mzLib</Filter>
+    </ClInclude>
+    <ClInclude Include="mzLib\mz_light.h">
+      <Filter>mzLib</Filter>
+    </ClInclude>
+    <ClInclude Include="mzLib\mz_malloc.h">
+      <Filter>mzLib</Filter>
+    </ClInclude>
+    <ClInclude Include="mzLib\mz_njdraw.h">
+      <Filter>mzLib</Filter>
+    </ClInclude>
+    <ClInclude Include="object\o_bush.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="object\o_flower.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="object\o_tree.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="gfz_act2\stg_act2.h">
+      <Filter>gfz_act2</Filter>
+    </ClInclude>
+    <ClInclude Include="object\o_internal.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="object\o_spike.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="object\o_emblem.h">
+      <Filter>object</Filter>
+    </ClInclude>
+    <ClInclude Include="mzLib\mz_shadow.h">
+      <Filter>mzLib</Filter>
+    </ClInclude>
+    <ClInclude Include="gfz_act1\o_wall.h">
+      <Filter>gfz_act1</Filter>
+    </ClInclude>
+    <ClInclude Include="gfz_savedata.h" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,27 @@
+TEXTURE_START
+
+TEXTURENAME     texture_BGTEX_GFZ[]
+START
+        TEXN ( (void*)"gfz_bg1" ),
+        TEXN ( (void*)"gfz_bg2" ),
+        TEXN ( (void*)"gfz_bg3" ),
+        TEXN ( (void*)"gfz_bg4" ),
+        TEXN ( (void*)"gfz_bg5" ),
+        TEXN ( (void*)"gfz_bg6" ),
+        TEXN ( (void*)"gfs_cld1" ),
+        TEXN ( (void*)"gfs_cld2" ),
+        TEXN ( (void*)"gfs_cld3" ),
+        TEXN ( (void*)"gfs_cld4" ),
+        TEXN ( (void*)"gfsm1r" ),
+        TEXN ( (void*)"gfsm2r" ),
+        TEXN ( (void*)"gfsm3r" ),
+        TEXN ( (void*)"gfsm4r" ),
+END
+
+TEXTURELIST     texlist_BGTEX_GFZ[]
+START
+TextureList     texture_BGTEX_GFZ,
+TextureNum      14,
+END
+
+TEXTURE_END

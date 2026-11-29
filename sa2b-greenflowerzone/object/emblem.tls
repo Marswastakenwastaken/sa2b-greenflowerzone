@@ -1,0 +1,18 @@
+TEXTURE_START
+
+TEXTURENAME     texture_emblem[]
+START
+        TEXN ( (void*)"EMBMA0" ),
+        TEXN ( (void*)"EMBMB0" ),
+        TEXN ( (void*)"EMBMC0" ),
+        TEXN ( (void*)"EMBMD0" ),
+        TEXN ( (void*)"EMBME0" )
+END
+
+TEXTURELIST     texlist_emblem[]
+START
+TextureList     texture_emblem,
+TextureNum      5,
+END
+
+TEXTURE_END

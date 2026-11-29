@@ -1,0 +1,17 @@
+TEXTURE_START
+
+TEXTURENAME     texture_GFZA1_CFALL[]
+START
+        TEXN ( (void*)"cfall1" ),
+        TEXN ( (void*)"cfall2" ),
+        TEXN ( (void*)"cfall3" ),
+        TEXN ( (void*)"cfall4" ),
+END
+
+TEXTURELIST     texlist_GFZA1_CFALL[]
+START
+TextureList     texture_GFZA1_CFALL,
+TextureNum      4,
+END
+
+TEXTURE_END

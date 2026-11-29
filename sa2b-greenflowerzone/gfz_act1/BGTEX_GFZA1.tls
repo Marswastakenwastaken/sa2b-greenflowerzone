@@ -1,0 +1,37 @@
+TEXTURE_START
+
+TEXTURENAME     texture_BGTEX_GFZA1[]
+START
+        TEXN ( (void*)"cfall1" ),
+        TEXN ( (void*)"cfall2" ),
+        TEXN ( (void*)"cfall3" ),
+        TEXN ( (void*)"cfall4" ),
+        TEXN ( (void*)"fwater1" ),
+        TEXN ( (void*)"fwater2" ),
+        TEXN ( (void*)"fwater3" ),
+        TEXN ( (void*)"fwater4" ),
+        TEXN ( (void*)"fwater5" ),
+        TEXN ( (void*)"fwater6" ),
+        TEXN ( (void*)"fwater7" ),
+        TEXN ( (void*)"fwater8" ),
+        TEXN ( (void*)"fwater9" ),
+        TEXN ( (void*)"fwater10" ),
+        TEXN ( (void*)"fwater11" ),
+        TEXN ( (void*)"fwater12" ),
+        TEXN ( (void*)"fwater13" ),
+        TEXN ( (void*)"fwater14" ),
+        TEXN ( (void*)"fwater15" ),
+        TEXN ( (void*)"fwater16" ),
+        TEXN ( (void*)"gfall1" ),
+        TEXN ( (void*)"gfall2" ),
+        TEXN ( (void*)"gfall3" ),
+        TEXN ( (void*)"gfall4" ),
+END
+
+TEXTURELIST     texlist_BGTEX_GFZA1[]
+START
+TextureList     texture_BGTEX_GFZA1,
+TextureNum      24,
+END
+
+TEXTURE_END

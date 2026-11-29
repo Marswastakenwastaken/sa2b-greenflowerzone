@@ -1,0 +1,29 @@
+TEXTURE_START
+
+TEXTURENAME     texture_GFZA1_FWATER[]
+START
+        TEXN ( (void*)"fwater1" ),
+        TEXN ( (void*)"fwater2" ),
+        TEXN ( (void*)"fwater3" ),
+        TEXN ( (void*)"fwater4" ),
+        TEXN ( (void*)"fwater5" ),
+        TEXN ( (void*)"fwater6" ),
+        TEXN ( (void*)"fwater7" ),
+        TEXN ( (void*)"fwater8" ),
+        TEXN ( (void*)"fwater9" ),
+        TEXN ( (void*)"fwater10" ),
+        TEXN ( (void*)"fwater11" ),
+        TEXN ( (void*)"fwater12" ),
+        TEXN ( (void*)"fwater13" ),
+        TEXN ( (void*)"fwater14" ),
+        TEXN ( (void*)"fwater15" ),
+        TEXN ( (void*)"fwater16" ),
+END
+
+TEXTURELIST     texlist_GFZA1_FWATER[]
+START
+TextureList     texture_GFZA1_FWATER,
+TextureNum      16,
+END
+
+TEXTURE_END

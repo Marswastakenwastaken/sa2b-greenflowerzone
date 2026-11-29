@@ -1,0 +1,14 @@
+TEXTURE_START
+
+TEXTURENAME     texture_tree[]
+START
+        TEXN ( (void*)"tre1a0" )
+END
+
+TEXTURELIST     texlist_tree[]
+START
+TextureList     texture_tree,
+TextureNum      1,
+END
+
+TEXTURE_END

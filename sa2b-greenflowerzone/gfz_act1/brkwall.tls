@@ -1,0 +1,14 @@
+TEXTURE_START
+
+TEXTURENAME     texture_brkwall[]
+START
+        TEXN ( (void*)"GFZCRAK2" )
+END
+
+TEXTURELIST     texlist_brkwall[]
+START
+TextureList     texture_brkwall,
+TextureNum      1,
+END
+
+TEXTURE_END

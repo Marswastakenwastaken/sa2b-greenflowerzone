@@ -1,0 +1,57 @@
+TEXTURE_START
+
+TEXTURENAME     texture_LANDTX_GFZA1[]
+START
+        TEXN ( (void*)"gfzblock" ),
+        TEXN ( (void*)"gfzbloks" ),
+        TEXN ( (void*)"gfzbrick" ),
+        TEXN ( (void*)"gfzbridg" ),
+        TEXN ( (void*)"gfzchek1" ),
+        TEXN ( (void*)"gfzchek2" ),
+        TEXN ( (void*)"gfzdoor" ),
+        TEXN ( (void*)"gfzfencw" ),
+        TEXN ( (void*)"gfzflr01" ),
+        TEXN ( (void*)"gfzflr02" ),
+        TEXN ( (void*)"gfzflr03" ),
+        TEXN ( (void*)"gfzflr05" ),
+        TEXN ( (void*)"gfzflr06" ),
+        TEXN ( (void*)"gfzflr08" ),
+        TEXN ( (void*)"gfzflr09" ),
+        TEXN ( (void*)"gfzflr10" ),
+        TEXN ( (void*)"gfzflr11" ),
+        TEXN ( (void*)"gfzflr12" ),
+        TEXN ( (void*)"gfzflr13" ),
+        TEXN ( (void*)"gfzflr14" ),
+        TEXN ( (void*)"gfzflr15" ),
+        TEXN ( (void*)"gfzflr16" ),
+        TEXN ( (void*)"gfzflr17" ),
+        TEXN ( (void*)"gfzflr18" ),
+        TEXN ( (void*)"gfzflr19" ),
+        TEXN ( (void*)"gfzflr21" ),
+        TEXN ( (void*)"gfzflr22" ),
+        TEXN ( (void*)"gfzfncb" ),
+        TEXN ( (void*)"gfzfncc" ),
+        TEXN ( (void*)"gfzfncd" ),
+        TEXN ( (void*)"gfzfncf" ),
+        TEXN ( (void*)"gfzgrass" ),
+        TEXN ( (void*)"gfzinsid" ),
+        TEXN ( (void*)"gfzrail" ),
+        TEXN ( (void*)"gfzrock" ),
+        TEXN ( (void*)"gfzroof" ),
+        TEXN ( (void*)"gfzvine1" ),
+        TEXN ( (void*)"gfzvine2" ),
+        TEXN ( (void*)"gfzvine3" ),
+        TEXN ( (void*)"gfzwall" ),
+        TEXN ( (void*)"gfzwall2" ),
+        TEXN ( (void*)"gfzwindw" ),
+        TEXN ( (void*)"oldrockw" ),
+        TEXN ( (void*)"GFZCRAK2" ),
+END
+
+TEXTURELIST     texlist_LANDTX_GFZA1[]
+START
+TextureList     texture_LANDTX_GFZA1,
+TextureNum      44,
+END
+
+TEXTURE_END

@@ -1,0 +1,14 @@
+TEXTURE_START
+
+TEXTURENAME     texture_flower[]
+START
+        TEXN ( (void*)"fwr2b0" )
+END
+
+TEXTURELIST     texlist_flower[]
+START
+TextureList     texture_flower,
+TextureNum      1,
+END
+
+TEXTURE_END

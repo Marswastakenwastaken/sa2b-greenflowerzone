@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="QuickBuild|Win32">
+      <Configuration>QuickBuild</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{b61d4204-5127-402c-acb0-15b048a7a07d}</ProjectGuid>
+    <RootNamespace>sa2bgreenflowerzone</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='QuickBuild|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='QuickBuild|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='QuickBuild|Win32'">
+    <OutDir>..\..\..\..\SteamLibrary\steamapps\common\Sonic Adventure 2\mods\Greenflower Zone</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>..\..\..\..\SteamLibrary\steamapps\common\Sonic Adventure 2\mods\Greenflower Zone</OutDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;TARGET_SA2B;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(SolutionDir)sa2-mod-loader\SA2ModLoader\include;$(SolutionDir)sa2-mod-loader\mod-loader-common\ModLoaderCommon;$(SolutionDir)sa2-mod-loader\libmodutils;$(SolutionDir)sa2b-render-fix\api;$(ProjectDir)mzLib;$(ProjectDir)object;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Disabled</Optimization>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <AdditionalLibraryDirectories>$(SolutionDir)bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SA2ModLoader.lib;ModLoaderCommon.lib;libmodutils.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='QuickBuild|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;TARGET_SA2B;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(SolutionDir)sa2-mod-loader\SA2ModLoader\include;$(SolutionDir)sa2-mod-loader\mod-loader-common\ModLoaderCommon;$(SolutionDir)sa2-mod-loader\libmodutils;$(SolutionDir)sa2b-render-fix\api;$(ProjectDir)mzLib;$(ProjectDir)object;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Full</Optimization>
+      <FloatingPointModel>Fast</FloatingPointModel>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <OmitFramePointers>true</OmitFramePointers>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <AdditionalLibraryDirectories>$(SolutionDir)bin;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SA2ModLoader.lib;ModLoaderCommon.lib;libmodutils.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="gfz_act1\o_wall.h" />
+    <ClInclude Include="gfz_act1\stg_act1.h" />
+    <ClInclude Include="gfz_act2\stg_act2.h" />
+    <ClInclude Include="gfz_savedata.h" />
+    <ClInclude Include="modloader.h" />
+    <ClInclude Include="mzLib\mz_chunk.h" />
+    <ClInclude Include="mzLib\mz_font.h" />
+    <ClInclude Include="mzLib\mz_lib.h" />
+    <ClInclude Include="mzLib\mz_light.h" />
+    <ClInclude Include="mzLib\mz_malloc.h" />
+    <ClInclude Include="mzLib\mz_njdraw.h" />
+    <ClInclude Include="mzLib\mz_shadow.h" />
+    <ClInclude Include="object\o_bush.h" />
+    <ClInclude Include="object\o_emblem.h" />
+    <ClInclude Include="object\o_flower.h" />
+    <ClInclude Include="object\o_internal.h" />
+    <ClInclude Include="object\o_spike.h" />
+    <ClInclude Include="object\o_tree.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="gfz_act1\o_wall.cpp" />
+    <ClCompile Include="gfz_act1\stg_act1.cpp" />
+    <ClCompile Include="gfz_act2\stg_act2.cpp" />
+    <ClCompile Include="gfz_advertise.cpp" />
+    <ClCompile Include="gfz_savedata.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="mzLib\mz_chunk.cpp" />
+    <ClCompile Include="mzLib\mz_font.cpp" />
+    <ClCompile Include="mzLib\mz_lib.cpp" />
+    <ClCompile Include="mzLib\mz_light.cpp" />
+    <ClCompile Include="mzLib\mz_malloc.cpp" />
+    <ClCompile Include="mzLib\mz_njdraw.cpp" />
+    <ClCompile Include="mzLib\mz_shadow.cpp" />
+    <ClCompile Include="object\o_bush.cpp" />
+    <ClCompile Include="object\o_emblem.cpp" />
+    <ClCompile Include="object\o_flower.cpp" />
+    <ClCompile Include="object\o_spike.cpp" />
+    <ClCompile Include="object\o_tree.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

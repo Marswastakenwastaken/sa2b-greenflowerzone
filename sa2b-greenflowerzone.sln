@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "sa2b-greenflowerzone", "sa2b-greenflowerzone\sa2b-greenflowerzone.vcxproj", "{B61D4204-5127-402C-ACB0-15B048A7A07D}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ModLoaderCommon", "sa2-mod-loader\mod-loader-common\ModLoaderCommon\ModLoaderCommon.vcxproj", "{EC0293F5-4BCF-46B2-8133-18CAEA141C5B}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SA2ModLoader", "sa2-mod-loader\SA2ModLoader\SA2ModLoader.vcxproj", "{3BF5C1B2-E3A4-43E7-9C2A-E445810834DE}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "libmodutils", "sa2-mod-loader\libmodutils\libmodutils.vcxproj", "{83C0F6B3-2297-4A14-98D6-F9C3E99192CE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Submodules", "Submodules", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		QuickBuild|x86 = QuickBuild|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B61D4204-5127-402C-ACB0-15B048A7A07D}.QuickBuild|x86.ActiveCfg = QuickBuild|Win32
+		{B61D4204-5127-402C-ACB0-15B048A7A07D}.QuickBuild|x86.Build.0 = QuickBuild|Win32
+		{B61D4204-5127-402C-ACB0-15B048A7A07D}.Release|x86.ActiveCfg = Release|Win32
+		{B61D4204-5127-402C-ACB0-15B048A7A07D}.Release|x86.Build.0 = Release|Win32
+		{EC0293F5-4BCF-46B2-8133-18CAEA141C5B}.QuickBuild|x86.ActiveCfg = Release|Win32
+		{EC0293F5-4BCF-46B2-8133-18CAEA141C5B}.QuickBuild|x86.Build.0 = Release|Win32
+		{EC0293F5-4BCF-46B2-8133-18CAEA141C5B}.Release|x86.ActiveCfg = Release|Win32
+		{EC0293F5-4BCF-46B2-8133-18CAEA141C5B}.Release|x86.Build.0 = Release|Win32
+		{3BF5C1B2-E3A4-43E7-9C2A-E445810834DE}.QuickBuild|x86.ActiveCfg = Release|Win32
+		{3BF5C1B2-E3A4-43E7-9C2A-E445810834DE}.QuickBuild|x86.Build.0 = Release|Win32
+		{3BF5C1B2-E3A4-43E7-9C2A-E445810834DE}.Release|x86.ActiveCfg = Release|Win32
+		{3BF5C1B2-E3A4-43E7-9C2A-E445810834DE}.Release|x86.Build.0 = Release|Win32
+		{83C0F6B3-2297-4A14-98D6-F9C3E99192CE}.QuickBuild|x86.ActiveCfg = Release|Win32
+		{83C0F6B3-2297-4A14-98D6-F9C3E99192CE}.QuickBuild|x86.Build.0 = Release|Win32
+		{83C0F6B3-2297-4A14-98D6-F9C3E99192CE}.Release|x86.ActiveCfg = Release|Win32
+		{83C0F6B3-2297-4A14-98D6-F9C3E99192CE}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EC0293F5-4BCF-46B2-8133-18CAEA141C5B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{3BF5C1B2-E3A4-43E7-9C2A-E445810834DE} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{83C0F6B3-2297-4A14-98D6-F9C3E99192CE} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D21F6FC9-02C9-4329-8FF8-B6C396A2AB6B}
+	EndGlobalSection
+EndGlobal

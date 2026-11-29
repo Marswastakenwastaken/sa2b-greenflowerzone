@@ -1,0 +1,14 @@
+TEXTURE_START
+
+TEXTURENAME     texture_bush[]
+START
+        TEXN ( (void*)"bus1a0" )
+END
+
+TEXTURELIST     texlist_bush[]
+START
+TextureList     texture_bush,
+TextureNum      1,
+END
+
+TEXTURE_END
